@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة رؤية للواجهات — كيتات فلاتر بمعاينة حية</title>
+<meta name="description" content="شاشات تطبيقات عربية كاملة الحركة مبنية بـ Flutter نقي: توصيل أكل، متجر ملابس، وبداية وتسجيل. جرّب المعاينة الحية بنفسك.">
+<style>
+  :root{
+    --bg:#FBF6EC; --ink:#1D2B22; --muted:#5A6B60; --green:#0E7A4D;
+    --amber:#F2A93B; --card:#fff; --radius:24px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",Tahoma,sans-serif;
+    line-height:1.7}
+  header{max-width:1080px;margin:0 auto;padding:56px 22px 10px;text-align:center}
+  .kicker{color:var(--green);font-weight:700;font-size:14px}
+  h1{font-size:clamp(26px,4.5vw,40px);margin:10px 0 8px;line-height:1.35}
+  .sub{color:var(--muted);max-width:640px;margin:0 auto;font-size:16.5px}
+  main{max-width:1080px;margin:0 auto;padding:28px 22px 60px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .card{background:var(--card);border-radius:var(--radius);padding:26px;
+    box-shadow:0 10px 30px rgba(29,43,34,.06);display:flex;flex-direction:column}
+  .tag{display:inline-block;background:rgba(14,122,77,.1);color:var(--green);
+    border-radius:999px;padding:2px 12px;font-size:12.5px;font-weight:700}
+  .card h2{margin:12px 0 6px;font-size:21px}
+  .card p{color:var(--muted);margin:0 0 14px;flex:1}
+  .moves{margin:0 0 18px;padding:0;list-style:none}
+  .moves li{padding:3px 0;font-size:14.5px}
+  .moves li::before{content:"✓ ";color:var(--green);font-weight:800}
+  .actions{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-block;border-radius:999px;padding:11px 22px;text-decoration:none;
+    font-weight:800;font-size:15px}
+  .btn.primary{background:var(--green);color:#fff}
+  .note{margin-top:26px;background:#fff;border-radius:var(--radius);padding:22px 26px;
+    box-shadow:0 10px 30px rgba(29,43,34,.05)}
+  .note a{color:var(--green);font-weight:700;text-decoration:none}
+  .soon{margin-top:20px;text-align:center;color:var(--muted);
+    border:1.5px dashed rgba(29,43,34,.18);border-radius:var(--radius);
+    padding:20px 26px;background:rgba(255,255,255,.55)}
+  .soon strong{color:var(--ink)}
+  footer{max-width:1080px;margin:0 auto;padding:0 22px 46px;color:var(--muted);
+    font-size:14px;text-align:center}
+  footer a{color:var(--green);font-weight:700;text-decoration:none}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">منتجات شركة رؤية</div>
+  <h1>مكتبة رؤية للواجهات</h1>
+  <p class="sub">كيتات فلاتر عربية كاملة الحركة — توصيل أكل ومتجر وبداية وتسجيل — مبنية بـ Flutter نقي من غير مكتبات أنيميشن. جرّب كل كيت بنفسك من المتصفح.</p>
+</header>
+<main>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">كيت ٠١</span>
+      <h2>سُفرة — توصيل أكل</h2>
+      <p>تطبيق توصيل كامل: رئيسية متصممة كمشهد، بحث بيتحول لشاشة، وتتبع طلب بخط بيرسم نفسه.</p>
+      <ul class="moves">
+        <li>الكارت بيكبر ويبقى صفحة الطبق</li>
+        <li>الطبق بيطير للسلة والإجمالي بيعدّ</li>
+        <li>خط التوصيل بيرسم نفسه والمندوب بيتحرك</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="sufra/">جرّب المعاينة الحية</a>
+      </div>
+    </article>
+    <article class="card">
+      <span class="tag">كيت ٠٢</span>
+      <h2>نسيج — متجر ملابس</h2>
+      <p>متجر بمنتجات حية: القطع بتتمايل مع السكرول، وتدور 3D بالسحب وتتلون مباشرة.</p>
+      <ul class="moves">
+        <li>تمايل فيزيائي مع سرعة التمرير</li>
+        <li>تدوير 3D وش وظهر بنابض</li>
+        <li>تغيير لون ومقاس بمؤشر منزلق</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="naseej/">جرّب المعاينة الحية</a>
+      </div>
+    </article>
+    <article class="card">
+      <span class="tag">كيت ٠٣</span>
+      <h2>نبض — بداية وتسجيل</h2>
+      <p>تجربة بداية كاملة: خط نبض بيرسم نفسه، كرة إعداد دوارة، وصفحات بتنزلق بنوابض.</p>
+      <ul class="moves">
+        <li>شاشة افتتاحية بخط نبض حي</li>
+        <li>صفحات تعريف بتنقل نابضي</li>
+        <li>ختام بقصاصات احتفالية</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="nabdh/">جرّب المعاينة الحية</a>
+      </div>
+    </article>
+  </div>
+  <div class="soon">
+    <strong>فيديوهات قريبًا</strong> — بنجهز فيديوهات عرض لكل كيت على يوتيوب، وهتظهر هنا أول ما تنزل.
+  </div>
+  <div class="note">
+    <strong>عاوز الكيت ده في تطبيقك؟</strong>
+    الكود الكامل متاح ضمن منتجات رؤية — الكيتات دي جزء من مكتبة رؤية الداخلية لبناء تطبيقات العملاء. اطلب تطبيقك من
+    <a href="https://roeia.com">roeia.com</a> وهنبنيه بنفس مستوى الحركة والجودة.
+  </div>
+</main>
+<footer>
+  مكتبة رؤية للواجهات من <a href="https://roeia.com">شركة رؤية</a> — Flutter نقي، عربي RTL، رسومات مرسومة بالكود.
+</footer>
+</body>
+</html>
