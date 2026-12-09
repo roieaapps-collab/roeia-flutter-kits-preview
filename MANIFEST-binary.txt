@@ -20,6 +20,14 @@ layaqa/icons/Icon-192.png	5292
 layaqa/icons/Icon-512.png	8252
 layaqa/icons/Icon-maskable-192.png	5594
 layaqa/icons/Icon-maskable-512.png	20998
+liquidbead/assets/AssetManifest.bin	2
+liquidbead/assets/fonts/MaterialIcons-Regular.otf	5484
+liquidbead/assets/fonts/fallback/Roboto-Regular.ttf	171676
+liquidbead/favicon.png	917
+liquidbead/icons/Icon-192.png	5292
+liquidbead/icons/Icon-512.png	8252
+liquidbead/icons/Icon-maskable-192.png	5594
+liquidbead/icons/Icon-maskable-512.png	20998
 mahfaza/assets/AssetManifest.bin	2
 mahfaza/assets/fonts/MaterialIcons-Regular.otf	5716
 mahfaza/assets/fonts/fallback/Roboto-Regular.ttf	171676

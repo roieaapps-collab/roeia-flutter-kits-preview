@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/roeia-flutter-kits-preview/liquidbead/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="حبة سائلة — شريط تنقل سائل عربي من مكتبة رؤية: حبة تنزلق بين التبويبات بانضغاط وتمدد نابضي، قطرة تتبعها وتندمج، أيقونات ترتفع، وشارات تنط.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="liquid_bead_bar">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>حبة سائلة — شريط تنقل سائل</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    /* Roeia phone frame: wide screens show the app inside a phone */
+    html, body { height: 100%; margin: 0; }
+    #phone-host { width: 100%; height: 100%; }
+    @media (min-width: 561px) {
+      body {
+        background:
+          radial-gradient(900px 600px at 50% 38%, rgba(45,212,191,.12), rgba(45,212,191,0) 60%),
+          radial-gradient(1400px 900px at 50% 110%, rgba(34,211,238,.10), rgba(34,211,238,0) 55%),
+          #08131D;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 18px; overflow: hidden;
+      }
+      #phone-host {
+        width: 412px; height: min(892px, 92vh); flex: none;
+        border-radius: 44px; overflow: hidden; position: relative;
+        box-shadow: 0 0 0 11px #141414, 0 0 0 12px rgba(45,212,191,.30), 0 34px 70px rgba(0,0,0,.45);
+      }
+      body::after {
+        content: "معاينة حية — مكتبة رؤية للواجهات";
+        font-family: "Noto Kufi Arabic", "IBM Plex Sans Arabic", Tahoma, sans-serif;
+        font-size: 13px; font-weight: 700; color: #7FB3AC; letter-spacing: .2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="phone-host"></div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
